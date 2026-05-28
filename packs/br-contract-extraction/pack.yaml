@@ -1,0 +1,17 @@
+id: br-contract-extraction
+name: Brazilian Contract Extraction
+description: >-
+  Extract structured values from Brazilian contracts (compra/venda, prestação
+  de serviços, locação, trabalho). Handles CNPJ/CPF validation, R$ currency
+  parsing, DD/MM/YYYY dates, and common clause types. Designed to let
+  Haiku 4.5 match frontier-model extraction quality at 1/20th the cost.
+language: pt-BR
+tags:
+  - ocr
+  - extraction
+  - legal
+  - brazil
+  - structured-output
+recommended_model: anthropic/claude-haiku-4.5
+version: "0.1.0"
+author: Airlock Technologies

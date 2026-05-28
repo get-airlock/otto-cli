@@ -1,0 +1,20 @@
+id: constellation-judge
+name: ConstellationBench Semantic Judge
+description: >-
+  Semantic scorer for DECF behavioral fidelity. Takes a (prompt, persona, model
+  response) triple and returns per-drive scores (0.0-1.0) grounded in behavioral
+  meaning rather than keyword matching. Designed to replace the lexical
+  signal-word scorer in ConstellationBench — directly addresses the stated
+  "lexical not semantic" limitation in the methodology. Output is strict JSON
+  for reproducible automated scoring.
+language: en
+tags:
+  - evaluation
+  - benchmarking
+  - persona
+  - decf
+  - judge
+  - constellation-bench
+recommended_model: anthropic/claude-haiku-4.5
+version: "0.1.0"
+author: Airlock Technologies
